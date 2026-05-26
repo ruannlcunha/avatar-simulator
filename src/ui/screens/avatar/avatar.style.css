@@ -1,0 +1,49 @@
+
+.avatar-screen {
+    width: 100%;
+    height: 100%;
+    background-image: url(../../../assets/img/backgrounds/laboratorios.png);
+    background-size: cover;
+    background-position: left;
+    animation: leftToRight 60s ease-in-out alternate-reverse infinite;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.avatar-screen h1 {
+    font-size: 42px;
+    color: var(--white);
+    text-shadow: var(--borda-texto);
+    margin: 0;
+}
+
+.avatar-screen .avatar{
+    height: 50%;
+}
+
+.avatar-screen select {
+    margin: 5px;
+    font-size: 42px;
+    width: 75%;
+    background-color: var(--blue-transparent);
+    border: double 4px var(--blue);
+    color: var(--white);
+    text-shadow: var(--borda-texto);
+}
+
+.avatar-screen button {
+    margin: 5px;
+    font-size: 42px;
+    width: 90%;
+    background-color: var(--grey);
+    border: double 4px var(--blue);
+    color: var(--white);
+    text-shadow: var(--borda-texto);
+}
+
+.avatar-screen button:hover {
+    color: var(--light-blue);
+    background-color: var(--light-grey);
+}

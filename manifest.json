@@ -1,0 +1,11 @@
+{
+    "theme_color": "#2596be",
+    "background_color": "#ffffff",
+    "id": "https://ruannlcunha.github.io/avatar-simulator/",
+    "start_url": "https://ruannlcunha.github.io/avatar-simulator/",
+    "name": "Orion: Guilda do Infinito",
+    "short_name": "Guilda do Infinito",
+    "prefer_related_applications": false,
+    "display": "fullscreen",
+    "orientation": "landscape"
+  }

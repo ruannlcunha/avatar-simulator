@@ -1,0 +1,7 @@
+export { RootScreen } from "./root/root.screen"
+export { StartScreen } from "./start/start.screen"
+export { NovoJogoScreen } from "./novo-jogo/novo-jogo.screen"
+export { HomeScreen } from "./home/home.screen"
+export { AvatarScreen } from "./avatar/avatar.screen"
+export { ExplorarScreen } from "./explorar/explorar.screen"
+export { DiarioScreen } from "./diario/diario.screen"

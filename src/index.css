@@ -1,0 +1,105 @@
+
+:root {
+  --box-interior: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px inset, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px inset, rgba(0, 0, 0, 0.35) 0px -50px 36px -28px inset;
+  --box-brilho: var(--white) 0px 0px 5px 2px, var(--white) 0px 0px 0px 2px;
+
+  --borda-texto: 2px 0px var(--black), 0px 2px var(--black), -2px 0px var(--black), 0px -2px var(--black);
+  --borda-texto-grossa: 3px 0px var(--black), 0px 3px var(--black), -3px 0px var(--black), 0px -3px var(--black);
+  --borda-texto-branco: 2px 0px var(--white), 0px 2px var(--white), -2px 0px var(--white), 0px -2px var(--white);
+  --borda-texto-brilho: 2px 0px var(--black), 0px 2px var(--black), -2px 0px var(--black), 0px -2px var(--black), 2px 2px 15px var(--white);
+  --borda-texto-verde: 2px 0px var(--black), 0px 2px var(--black), -2px 0px var(--black), 0px -2px var(--black), 4px 0px 2px var(--green), 0px 4px 2px var(--green),
+    -4px 0px 2px var(--green), 0px -4px 2px var(--green);
+  --borda-texto-vermelho: 2px 0px var(--black), 0px 2px var(--black), -2px 0px var(--black), 0px -2px var(--black), 4px 0px 2px var(--red), 0px 4px 2px var(--red),
+    -4px 0px 2px var(--red), 0px -4px 2px var(--red);
+  --borda-texto-vermelho-fina: 2px 0px var(--black), 0px 2px var(--black), -2px 0px var(--black), 0px -2px var(--black), 2px 0px 2px var(--red), 0px 2px 2px var(--red),
+    -2px 0px 2px var(--red), 0px -2px 2px var(--red);
+  --borda-texto-sombra: 2px 0px var(--black), 0px 2px var(--black), -2px 0px var(--black), 0px -2px var(--black), 2px 2px 10px var(--black);
+
+  --black: #000000;
+  --light-black: #181818;
+  --grey: #494949;
+  --light-grey: #d4d4d4;
+  --white: #ffffff;
+  --red: #fe2826;
+  --mid-red: #a70906;
+  --dark-red: #61110f;
+  --red-transparent: #b90b08d8;
+  --black-transparent: #000000e5;
+  --dark-grey-transparent: #616161b0;
+  --grey-transparent: #d4d4d4b0;
+  --yellow-transparent: #fdff7698;
+  --white-transparent: #ffffffb0;
+  --cyan-transparent: #cef8ff63;
+  --blue-transparent: #1e43949c;
+  --light-blue: #82dcfd;
+  --pacific-blue: #2596be;
+  --blue-grey: #7ba1b8;
+  --blue-metal: #6487a8;
+  --blue-green: #00ff96;
+  --blue: #1e4394;
+  --mid-blue: #0d2f7a;
+  --dark-blue: #0f2249;
+  --light-green: #43d843;
+  --green: #00b800;
+  --mid-green: #0a610a;
+  --dark-green: #0b410b;
+  --purple: #5d0274;
+  --dark-purple: #2b0535;
+  --cyan: #44dbfa;
+  --background: #f0f0f0;
+  --cyan-background: #e0ecf8;
+  --background-text: #00000065;
+  --pink: #ff6df3;
+}
+
+body {
+  box-sizing: border-box;
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+@keyframes fade-out {
+  from {
+    opacity: 100%;
+  }
+  to {
+    opacity: 0%;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0%;
+  }
+  to {
+    opacity: 100%;
+  }
+}
+
+@keyframes topToBottom {
+  from {background-position: top;}
+  to {background-position: bottom;}
+}
+
+@keyframes leftToRight {
+  from {
+    background-position: left;
+  }
+  to {
+    background-position: right;
+  }
+}
+
+@media screen and (max-height: 479px) {
+  
+}
+
+
+@media screen and (min-height: 480px) and (max-height: 1023px) {
+    
+}

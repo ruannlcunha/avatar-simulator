@@ -1,0 +1,47 @@
+
+.home-screen {
+    width: 100%;
+    height: 100%;
+    background-image: url(../../../assets/img/backgrounds/home.png);
+    background-size: cover;
+    background-position: left;
+    animation: leftToRight 60s alternate-reverse infinite;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.home-screen h1 {
+    font-size: 42px;
+    color: var(--white);
+    text-shadow: var(--borda-texto);
+    margin: 0;
+}
+
+.home-screen .botoes-list {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 75%;
+    height: 50%;
+}
+
+.home-screen .avatar{
+    height: 50%;
+}
+
+.home-screen .botoes-list button {
+    margin: 5px;
+    font-size: 42px;
+    width: 100%;
+    background-color: var(--grey);
+    border: double 4px var(--blue);
+    color: var(--white);
+    text-shadow: var(--borda-texto);
+}
+
+.home-screen .botoes-list button.bloqueado {
+    opacity: 30%;
+}

@@ -1,0 +1,208 @@
+
+.cena-container {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: flex-end;
+    animation: leftToRight 60s ease-in-out alternate-reverse infinite;
+}
+.cena-container img {
+    max-height: 50%;
+    max-width: 90%;
+    position: relative;
+    top: 10%;
+}
+
+.cena-container .dialogo-container {
+    width: 100%;
+    height: 50%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: flex-end;
+    position: relative;
+}
+
+.cena-container .conflito-container {
+    width: 100%;
+    height: 40%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+    margin-top: 10%;
+}
+
+.cena-container .conflito-container .porcentagem {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 90%;
+}
+
+.cena-container .conflito-container .porcentagem h2 {
+    margin: 0;
+    font-size: 28px;
+    color: var(--white);
+    text-shadow: var(--borda-texto);
+}
+
+.cena-container .conflito-container .porcentagem .barra-porcentagem {
+    width: 90%;
+    height: 3vh;
+    border: solid 3px var(--white);
+    transform: skew(-10deg);
+}
+
+.cena-container .conflito-container button {
+    width: 20vh;
+    height: 20vh;
+    border-radius: 100%;
+    border: solid 5px var(--white);
+    background: radial-gradient(circle,rgba(255, 0, 0, 1) 0%, rgba(120, 1, 1, 1) 100%);
+    font-size: 36px;
+    color: var(--white);
+    text-shadow: var(--borda-texto);
+    font-weight: 700;
+    transition: all 0.1s;
+    margin: 10%;
+}
+
+.cena-container .conflito-container button:active {
+    transition: all 0.1s;
+    width: 21vh;
+    height: 21vh;
+    animation: button-clicked 0.1s infinite alternate-reverse;
+}
+
+.cena-container .dialogo-container header {
+    width: 90%;
+    height: 15%;
+    display: flex;
+    align-items: self-end;
+}
+
+.cena-container .dialogo-container h1 {
+    font-size: 36px;
+    color: var(--white);
+    text-shadow: var(--borda-texto);
+    margin: 0;
+    background-color: var(--black-transparent);
+    border: double 5px var(--blue);
+    padding: 0 10px;
+}
+
+.cena-container .dialogo-container section {
+    width: 90%;
+    height: 75%;
+    background-color: var(--black-transparent);
+    border: double 5px var(--blue);
+    margin-bottom: 5%;
+    padding: 0;
+    color: var(--white);
+}
+
+.cena-container .dialogo-container section p {
+    height: 80%;
+    margin: 5px 10px;
+    overflow-y: auto;
+    font-family: sans-serif;
+    font-size: 28px;
+}
+
+.cena-container .dialogo-container .ticker {
+    width: 100%;
+    height: 15%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.cena-container .dialogo-container .ticker h3 {
+    color: var(--white);
+    font-size: 20px;
+    margin: 0;
+    animation: ticker 2s alternate-reverse infinite ease-in-out;
+    opacity: 80%;
+    margin: 0 5px;
+}
+
+.cena-container .dialogo-container ul {
+    list-style: none;
+    width: 90%;
+    height: 100%;
+    padding: 0;
+    margin: 0;
+    margin-left: 5%;
+}
+
+.cena-container .dialogo-container ul li .botao {
+    border: solid 2px var(--grey);
+    background-color: var(--cyan-transparent);
+    font-size: 28px;
+    width: 100%;
+    height: auto;
+    margin: 5px 0;
+    color: var(--white);
+    text-shadow: var(--borda-texto);
+    word-break: break-word;
+}
+
+.cena-container .dialogo-container ul li .botao:hover {
+    background-color: var(--white-transparent);
+}
+
+.cena-container .voltar-button {
+    position: absolute;
+    top: 5px;
+    color: var(--white);
+    text-shadow: var(--borda-texto);
+    font-size: 28px;
+    border: none;
+    background-color: var(--black-transparent);
+    opacity: 50%;
+}
+
+.cena-container .voltar-button.esquerda {
+    left: 5px;
+}
+
+.cena-container .voltar-button.direita {
+    right: 5px;
+}
+
+.cena-container .tempo {
+    position: relative;
+    top: 15%;
+    color: var(--white);
+    text-shadow: var(--borda-texto);
+    font-size: 56px;
+}
+
+
+@keyframes ticker {
+  0% {
+    opacity: 25%;
+  }
+  50% {
+    opacity: 80%;
+  }
+  100% {
+    opacity: 25%;
+  }
+}
+
+@keyframes button-clicked {
+  0% {
+    width: 20vh;
+    height: 20vh;
+  }
+  100% {
+    width: 21vh;
+    height: 21vh;
+  }
+}

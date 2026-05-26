@@ -1,0 +1,53 @@
+
+.start-screen {
+    width: 100%;
+    height: 100%;
+    background-image: url(../../../assets/img/backgrounds/pandora.png);
+    background-size: cover;
+    background-position: left;
+    animation: leftToRight 60s ease-in-out alternate-reverse infinite;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.start-screen h1 {
+    font-size: 42px;
+    color: var(--white);
+    text-shadow: var(--borda-texto);
+    margin: 0;
+}
+.start-screen h2 {
+    margin: 0;
+    font-size: 24px;
+    color: var(--white);
+    text-shadow: var(--borda-texto);
+    margin-bottom: 25%;
+}
+
+.start-screen .botoes-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 75%;
+}
+
+.start-screen .botoes-list button {
+    margin: 5px;
+    font-size: 42px;
+    width: 100%;
+    background-color: var(--grey);
+    border: double 4px var(--blue);
+    color: var(--white);
+    text-shadow: var(--borda-texto);
+}
+
+.start-screen .botoes-list .desativado {
+    opacity: 30%;
+}
+
+.start-screen .botoes-list .botao:hover {
+    color: var(--light-blue);
+    background-color: var(--light-grey);
+}

@@ -1,0 +1,146 @@
+
+.diario-screen {
+    width: 100%;
+    height: 100%;
+    background-image: url(../../../assets/img/backgrounds/laboratorios.png);
+    background-size: cover;
+    background-position: left;
+    animation: leftToRight 60s ease-in-out alternate-reverse infinite;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.diario-screen h1 {
+    font-size: 42px;
+    color: var(--white);
+    text-shadow: var(--borda-texto);
+    margin: 0;
+}
+
+.diario-screen p {
+    width: 90%;
+    font-size: 20px;
+    color: var(--white);
+    text-shadow: var(--borda-texto);
+    margin: 5px 0;
+    text-align: center;
+    background-color: var(--black-transparent);
+}
+
+.diario-screen .porcentagem {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 90%;
+}
+
+.diario-screen .porcentagem h2 {
+    margin: 0;
+    font-size: 24px;
+    color: var(--white);
+    text-shadow: var(--borda-texto);
+}
+
+.diario-screen .porcentagem .barra-porcentagem {
+    width: 90%;
+    height: 10px;
+    border: solid 3px var(--white);
+    transform: skew(-25deg);
+}
+
+.diario-screen .eventos-list {
+    border: solid 3px var(--blue);
+    background-color: var(--black-transparent);
+    width: 90%;
+    height: 65%;
+    margin: 10px 0;
+}
+
+.diario-screen .eventos-list ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    overflow-y: auto;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.diario-screen .eventos-list ul li {
+    margin: 5px 0;
+    width: 90%;
+    height: 7vh;
+    border: solid 2px var(--blue);
+    background-color: var(--dark-grey-transparent);
+    display: flex;
+    align-items: center;
+}
+
+.diario-screen .eventos-list ul li .esquerda {
+    border-right: solid 2px var(--blue);
+    width: 20%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--black-transparent);
+}
+
+.diario-screen .eventos-list ul li .esquerda img {
+    height: 100%;
+}
+
+.diario-screen .eventos-list ul li .esquerda img.bloqueado {
+    filter: brightness(0%);
+}
+
+.diario-screen .eventos-list ul li .direita {
+    width: 80%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.diario-screen .eventos-list ul li .direita button {
+    margin: 5px;
+    font-size: 16px;
+    width: 90%;
+    background-color: var(--light-grey);
+    border: double 4px var(--blue);
+    color: var(--white);
+    text-shadow: var(--borda-texto);
+}
+
+.diario-screen .eventos-list ul li .direita h2 {
+    font-size: 16px;
+    margin: 0;
+    margin-left: 5px;
+    color: var(--white);
+    text-shadow: var(--borda-texto);
+}
+
+.diario-screen button {
+    margin: 5px;
+    font-size: 42px;
+    width: 90%;
+    background-color: var(--grey);
+    border: double 4px var(--blue);
+    color: var(--white);
+    text-shadow: var(--borda-texto);
+}
+
+.diario-screen button.bloqueado {
+    opacity: 30%;
+}
+
+.diario-screen button:hover {
+    color: var(--light-blue);
+    background-color: var(--light-grey);
+}
